@@ -1,0 +1,15 @@
+// German layout with Portuguese keys on AltGr.
+//
+// AltGr+C = ç, Shift+AltGr+C = Ç
+// AltGr+A = ã, Shift+AltGr+A = Ã
+// AltGr+O = õ, Shift+AltGr+O = Õ
+
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "de(basic)"
+    name[Group1] = "German (Portuguese keys)";
+
+    key <AB03> { [ c, C, ccedilla, Ccedilla ] }; // C
+    key <AC01> { [ a, A, atilde, Atilde ] };     // A
+    key <AD09> { [ o, O, otilde, Otilde ] };     // O
+};

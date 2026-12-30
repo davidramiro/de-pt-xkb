@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xkbConfigRegistry SYSTEM "xkb.dtd">
+<xkbConfigRegistry version="1.1">
+  <layoutList>
+    <layout>
+      <configItem>
+        <name>de-pt</name>
+        <shortDescription>de</shortDescription>
+        <description>German (Portuguese keys)</description>
+      </configItem>
+    </layout>
+  </layoutList>
+  <optionList/>
+</xkbConfigRegistry>
